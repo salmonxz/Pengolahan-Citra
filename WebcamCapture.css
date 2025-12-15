@@ -1,0 +1,377 @@
+/**
+ * File: WebcamCapture.css
+ * Fungsi: Styling untuk komponen WebcamCapture
+ * Desain: Responsive dan simple (centered)
+ */
+
+.webcam-container {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+}
+
+.main-content {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Container - centered */
+.webcam-container .container {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    max-width: 600px;
+    width: 100%;
+    text-align: center;
+}
+
+/* Title */
+.webcam-container .title {
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 1.8em;
+    font-weight: 600;
+}
+
+/* Video container */
+.webcam-container .video-container {
+    margin-bottom: 25px;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #000;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.webcam-container .webcam-video {
+    width: 100%;
+    display: block;
+    max-height: 400px;
+    object-fit: cover;
+}
+
+.webcam-container .captured-image {
+    width: 100%;
+    display: block;
+    max-height: 400px;
+    object-fit: contain;
+    background: #000;
+}
+
+/* Button container */
+.webcam-container .button-container {
+    margin-bottom: 25px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.webcam-container .capture-button {
+    background: linear-gradient(135deg, #2196F3 0%, #1976D2 100%);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 4px 15px rgba(33, 150, 243, 0.3);
+    min-width: 180px;
+}
+
+.webcam-container .capture-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(33, 150, 243, 0.4);
+}
+
+/* Detect button */
+.webcam-container .detect-button {
+    background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 4px 15px rgba(76, 175, 80, 0.3);
+    min-width: 200px;
+}
+
+.webcam-container .detect-button:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(76, 175, 80, 0.4);
+}
+
+.webcam-container .detect-button:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+.webcam-container .detect-button:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* Result container */
+.webcam-container .result-container {
+    margin-top: 20px;
+    padding: 20px;
+    background: #f5f5f5;
+    border-radius: 10px;
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Result text */
+.webcam-container .result-text {
+    font-size: 20px;
+    font-weight: 600;
+    color: #666;
+    transition: all 0.3s;
+    margin: 0;
+}
+
+/* Error message */
+.webcam-container .error-message {
+    margin-top: 15px;
+    padding: 10px;
+    background: #ffebee;
+    border-radius: 8px;
+    color: #f44336;
+    font-size: 14px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .webcam-container .container {
+        padding: 20px;
+    }
+    
+    .webcam-container .title {
+        font-size: 1.5em;
+    }
+    
+    .webcam-container .webcam-video {
+        max-height: 300px;
+    }
+    
+    .webcam-container .detect-button {
+        font-size: 16px;
+        padding: 12px 24px;
+        min-width: 180px;
+    }
+    
+    .webcam-container .result-text {
+        font-size: 18px;
+    }
+}
+
+/* Sidebar */
+.webcam-container .sidebar {
+    width: 400px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    max-height: calc(100vh - 40px);
+    overflow: hidden;
+}
+
+.sidebar-header {
+    padding: 20px;
+    border-bottom: 2px solid #f0f0f0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sidebar-header h2 {
+    margin: 0;
+    color: #333;
+    font-size: 1.5em;
+}
+
+.close-sidebar {
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: #666;
+    cursor: pointer;
+    padding: 0;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: all 0.3s;
+}
+
+.close-sidebar:hover {
+    background: #f0f0f0;
+    color: #333;
+}
+
+.sidebar-content {
+    padding: 20px;
+    overflow-y: auto;
+    flex: 1;
+}
+
+.sidebar-image-container {
+    margin-bottom: 20px;
+}
+
+.sidebar-image {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.download-button {
+    width: 100%;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.download-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+.classification-badge {
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    color: white;
+    text-align: center;
+}
+
+.classification-badge h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.5em;
+}
+
+.confidence-text {
+    margin: 0;
+    font-size: 1.1em;
+    opacity: 0.9;
+}
+
+.description-section,
+.examples-section,
+.tips-section {
+    margin-bottom: 20px;
+}
+
+.description-section h4,
+.examples-section h4,
+.tips-section h4 {
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 1.2em;
+}
+
+.description-section p,
+.tips-section p {
+    color: #666;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.examples-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.examples-section li {
+    padding: 8px 12px;
+    margin-bottom: 8px;
+    background: #f5f5f5;
+    border-radius: 6px;
+    color: #333;
+    border-left: 4px solid #667eea;
+}
+
+.tips-section {
+    background: #fff9e6;
+    padding: 15px;
+    border-radius: 10px;
+    border-left: 4px solid #ffc107;
+}
+
+@media (max-width: 1024px) {
+    .webcam-container {
+        flex-direction: column;
+    }
+
+    .webcam-container .sidebar {
+        width: 100%;
+        max-width: 600px;
+        max-height: 500px;
+    }
+}
+
+@media (max-width: 480px) {
+    .webcam-container {
+        padding: 10px;
+        flex-direction: column;
+    }
+    
+    .webcam-container .container {
+        padding: 15px;
+    }
+    
+    .webcam-container .title {
+        font-size: 1.2em;
+        margin-bottom: 20px;
+    }
+    
+    .webcam-container .webcam-video,
+    .webcam-container .captured-image {
+        max-height: 250px;
+    }
+    
+    .webcam-container .detect-button,
+    .webcam-container .capture-button {
+        font-size: 14px;
+        padding: 10px 20px;
+        min-width: 150px;
+    }
+    
+    .webcam-container .result-text {
+        font-size: 16px;
+    }
+
+    .webcam-container .sidebar {
+        width: 100%;
+        max-height: 400px;
+    }
+
+    .sidebar-header h2 {
+        font-size: 1.2em;
+    }
+}
+
